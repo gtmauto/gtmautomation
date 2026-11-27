@@ -1,0 +1,23 @@
+/* Preserve the spacing and hierarchy of the bilingual edition. */
+html[lang="en"] .cover-title .dek { max-width: 53ch; line-height: 1.45; }
+html[lang="en"] .beat p, html[lang="en"] .scene-note p { line-height: 1.45; }
+html[lang="en"] .cover-title h1 { text-wrap: balance; }
+html[lang="en"] .ra-card { overflow-wrap: anywhere; }
+html[lang="en"] .ra-q { display: flex; gap: .75rem; align-items: baseline; justify-content: space-between; }
+html[lang="en"] .ra-copy { flex: none; }
+html[lang="en"] .help-options { min-width: 0; }
+html[lang="en"] .marketing .page-anchor { display: block; height: 0; }
+html[lang="en"] .cover h1, html[lang="en"] .beat h2, html[lang="en"] #features summary { overflow-wrap: break-word; }
+html[lang="en"] .marketing .pitch { scroll-margin-top: 5rem; }
+.marketing .sample-report { margin: 2.5rem 0; padding: clamp(1rem,3vw,2rem); border: 1px solid #b79779; border-radius: .85rem; background: #fff8ee; }
+.marketing .sample-report dl { margin: 1rem 0 0; }
+.marketing .sample-report dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-top: 1px solid #decab5; }
+.marketing .sample-report dt small { display: block; color: #654d3d; }
+.marketing .sample-report dd { margin: 0; font-weight: bold; white-space: nowrap; }
+html[lang="en"] #lead-form ul { padding-inline-start: 1.3rem; }
+@media (max-width: 460px) {
+  html[lang="en"] .cover-title .dek { font-size: 1.03rem; }
+  html[lang="en"] .beat h2 { font-size: clamp(1.45rem,6vw,2rem); }
+  html[lang="en"] .beat small { font-size: .88rem; }
+  html[lang="en"] .beat a { min-height: 44px; display: inline-flex; align-items: center; }
+}
