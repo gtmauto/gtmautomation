@@ -10,6 +10,7 @@ on:
         description: "Telegram alert test (ইচ্ছে করে একটা fail বানাবে)"
         type: boolean
         default: false
+permissions: {}
 jobs:
   check:
     runs-on: ubuntu-latest
