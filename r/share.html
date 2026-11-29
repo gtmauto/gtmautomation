@@ -96,7 +96,7 @@
       if (t.reply_seconds_typical) tiles.appendChild(tile(bn(t.reply_seconds_typical) + ' সেকেন্ড', 'সাধারণত উত্তর আসে'));
       if ((t.photos || 0) + (t.voice || 0)) tiles.appendChild(tile(bn((t.photos || 0) + (t.voice || 0)), 'ছবি ও ভয়েস মেসেজ বুঝেছে'));
     }
-    var days = (d.days || []).slice(-30); var max = Math.max.apply(null, days.map(function (x) { return x.replies; }).concat([1]));
+    var days = (d.days || []).slice(-30).map(function (x) { return { day: /^\d{4}-\d{2}-\d{2}$/.test(String(x.day)) ? String(x.day) : '', replies: Math.max(0, Number(x.replies) || 0) }; }); var max = Math.max.apply(null, days.map(function (x) { return x.replies; }).concat([1]));
     var w = 300 / Math.max(days.length, 1); var svg = '';
     days.forEach(function (x, i) { var h = Math.round((x.replies / max) * 110); svg += '<rect x="' + (i * w + 1).toFixed(1) + '" y="' + (118 - h) + '" width="' + Math.max(w - 2, 1).toFixed(1) + '" height="' + h + '" rx="2" fill="url(#g)"><title>' + bnDate(x.day) + ': ' + bn(x.replies) + '</title></rect>'; });
     el('chart').innerHTML = '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>' + svg;
