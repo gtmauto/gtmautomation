@@ -23,6 +23,11 @@ User-agent: Applebot-Extended
 User-agent: meta-externalagent
 Disallow: /
 
+# Shared AI-training preference (IETF AI Preferences draft; Microsoft honors it from 2027-02-01). Owner 2026-11-30.
+# Training only: Bing search and AI grounding/citations stay allowed.
+User-agent: __usage_ai-training
+Disallow: /
+
 User-agent: *
 Allow: /
 Disallow: /n8n/
