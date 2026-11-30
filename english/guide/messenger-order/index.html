@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="en-US"><head><meta charset="utf-8"/><meta content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' https://www.facebook.com; upgrade-insecure-requests; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.facebook.com; font-src 'self'; connect-src 'self' https://www.facebook.com https://connect.facebook.net; frame-src https://www.facebook.com" http-equiv="Content-Security-Policy"/><script defer="" src="/assets/shop-story-261123/counter-performance.js"></script><meta content="width=device-width,initial-scale=1" name="viewport"/><title>How to take orders on Facebook Messenger | GTM Automation</title><link href="/assets/shop-story-261123/system.css" rel="stylesheet"/><link href="/assets/shop-story-261123/link-style.css" rel="stylesheet"/><link href="/assets/shop-story-261123/manager-scenes.css" rel="stylesheet"/><script defer="" src="/assets/shop-story-261123/manager-art.js"></script><link href="/favicon.ico" rel="icon"/><script>
+
+    (function () {
+
+      var START = Date.parse('2026-10-29T00:00:00+06:00');
+
+      if (Date.now() < START && !/[?&]pixeltest=1(&|$)/.test(location.search)) return;
+
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+      fbq('set', 'autoConfig', false, '2912285685817296'); /* no automatic button-click / page-metadata events */
+
+      fbq('init', '2912285685817296');
+
+      fbq('track', 'PageView');
+
+      if (/ready-answers/.test(location.pathname)) fbq('track', 'ViewContent', { content_name: 'ready-answers' });
+
+      document.addEventListener('click', function (ev) {
+
+        var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+
+        if (!a) return;
+
+        var h = a.getAttribute('href') || '';
+
+        var ch = /wa\.me\//.test(h) ? 'whatsapp' : /(^|\/\/)m\.me\//.test(h) ? 'messenger' : /ig\.me\//.test(h) ? 'instagram' : /t\.me\//.test(h) ? 'telegram' : '';
+
+        if (ch) fbq('track', 'Contact', { content_name: ch });
+
+      }, true);
+
+    })();
+
+  </script><script defer="" src="/assets/utm.js?v=f9816a83"></script><link href="/assets/shop-story-261123/public.css" rel="stylesheet"/><link href="/assets/shop-english-261123/english.css" rel="stylesheet"/><link href="https://gtmautomation.net/english/guide/messenger-order/" rel="canonical"/><meta content="A step-by-step way to take orders in Facebook Messenger: confirm the product and price, size, color and quantity, address, payment, an order summary, and stock updates." name="description"/><meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/><meta content="article" property="og:type"/><meta content="How to take orders on Facebook Messenger" property="og:title"/><meta content="A step-by-step way to take orders in Facebook Messenger: confirm the product and price, size, color and quantity, address, payment, an order summary, and stock updates." property="og:description"/><meta content="https://gtmautomation.net/english/guide/messenger-order/" property="og:url"/><meta content="GTM Automation" property="og:site_name"/><meta content="en_US" property="og:locale"/><meta content="bn_BD" property="og:locale:alternate"/><meta content="https://gtmautomation.net/assets/shop-setup-card.webp" property="og:image"/><meta content="Shop setup by GTM Automation" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="How to take orders on Facebook Messenger" name="twitter:title"/><meta content="A step-by-step way to take orders in Facebook Messenger: confirm the product and price, size, color and quantity, address, payment, an order summary, and stock updates." name="twitter:description"/><meta content="https://gtmautomation.net/assets/shop-setup-card.webp" name="twitter:image"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gtmautomation.net/english/guide/messenger-order/#article","headline":"How to take orders on Facebook Messenger","description":"A step-by-step way to take orders in Facebook Messenger: confirm the product and price, size, color and quantity, address, payment, an order summary, and stock updates.","inLanguage":"en-US","datePublished":"2026-11-30","dateModified":"2026-11-30","mainEntityOfPage":"https://gtmautomation.net/english/guide/messenger-order/","author":{"@id":"https://gtmautomation.net/#organization"},"publisher":{"@id":"https://gtmautomation.net/#organization"},"about":["Facebook Messenger","F-commerce","Order management"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gtmautomation.net/english"},{"@type":"ListItem","position":2,"name":"How to take orders on Facebook Messenger","item":"https://gtmautomation.net/english/guide/messenger-order/"}]},{"@type":"Organization","@id":"https://gtmautomation.net/#organization","name":"GTM Automation","url":"https://gtmautomation.net/"}]}</script><link href="/assets/public-nav-261123/connect-nav.css" rel="stylesheet"/><link href="https://gtmautomation.net/guide/messenger-order/" hreflang="bn-BD" rel="alternate"/><link href="https://gtmautomation.net/english/guide/messenger-order/" hreflang="en" rel="alternate"/><link href="https://gtmautomation.net/guide/messenger-order/" hreflang="x-default" rel="alternate"/></head><body><header class="sitebar gtm-public-nav"><a aria-label="GTM Automation" class="wordmark gtm-nav-brand" href="/english" tabindex="0"><img alt="" height="30" src="/assets/shop-story-261123/logo-mark.svg" width="30"/><span>GTM</span> <span class="long">Automation</span></a><nav aria-label="Site navigation" class="gtm-nav-browse"><a class="gtm-nav-price" href="/pricing-en" tabindex="0">Pricing</a><a class="gtm-nav-explore" href="/english/explore/" tabindex="0">Explore</a><a class="gtm-nav-language" href="/guide/messenger-order/" hreflang="bn" lang="bn" tabindex="0">বাংলা</a></nav><nav aria-label="Page connection and client access" class="gtm-nav-actions"><a class="gtm-nav-connect" href="/connect-en" lang="en" tabindex="0">Facebook Page Connect</a><a class="gtm-nav-demo" href="/english/owner-demo/" lang="en" tabindex="0">Demo</a><a class="gtm-nav-login" href="https://app.gtmautomation.net/?lang=en" lang="en" tabindex="0">Client Login</a></nav></header><main class="folio" id="content">
+<nav aria-label="Breadcrumb" class="seo-crumb"><a href="/english">Home</a> / Guides / How to take orders on Facebook Messenger</nav>
+<h1>How to take orders on Facebook Messenger</h1>
+<p class="guide-meta"><small>Last checked: November 30, 2026 · Written by the GTM Automation team</small></p>
+<section id="answer"><p><strong>To take an order on Messenger: reply quickly, confirm which product the customer means, collect size, color, quantity, name, phone, full address and payment method, then send one summary, get a clear “yes”, and record the order in one place.</strong></p></section>
+<section id="step-1"><h2>1. Reply quickly</h2><p>Answer price questions without delay. Writing replies in advance for common questions about price, stock, delivery, returns and ordering saves you from typing them every time.</p></section>
+<section id="step-2"><h2>2. Confirm which product</h2><p>If the customer sends a photo or screenshot, match it to a product name or code. If two items look alike, ask which one they want.</p></section>
+<section id="step-3"><h2>3. Record size, color and quantity</h2><p>Check that the size and color are in stock before saying yes. If not, offer an alternative.</p></section>
+<section id="step-4"><h2>4. State the total clearly</h2><p>Write the item price, delivery charge and total separately so there is no surprise at delivery.</p></section>
+<section id="step-5"><h2>5. Take name, phone and full address</h2><p>Get the area, road or house number. Call the number if you need to check it works.</p></section>
+<section id="step-6"><h2>6. Agree the payment method</h2><p>Ask whether it is cash on delivery or advance payment. For advance payment, check yourself that the money reached your account before confirming.</p></section>
+<section id="step-7"><h2>7. Send a summary and get a “yes”</h2><p>Send item, size, quantity, total, address and payment in one message. The order is final when the customer checks it and says yes.</p></section>
+<section id="step-8"><h2>8. Keep orders in one place and update stock</h2><p>Orders get lost inside chats. Move every order to one list or app and take it off your stock.</p></section>
+<section id="step-9"><h2>9. Ask the owner about special requests</h2><p>Discounts, special delivery or custom work need the Shop owner’s decision before you promise them.</p></section>
+<section id="gtm-help"><h2>How GTM Automation helps</h2><ul><li>A Bangla chat assistant answers using your Shop’s own rules. At setup we prepare five common replies and update up to three each month.</li><li>It also understands product photos and voice messages, saves the order details in the Seller App and alerts you on Telegram.</li><li>Special questions are handed over to a person. The Shop owner makes the final payment check.</li><li>Products and stock live in the Seller App; a Telegram alert is sent when stock runs low.</li></ul><p><a href="/english/order-bot/">How a chat becomes an order</a> · <a href="/pricing-en">See the package and price</a></p></section>
+<section id="limits"><h2>Keep in mind</h2><p>The chat assistant does not promise anything beyond the information you give it. Discounts, special requests and confirming that money arrived stay with the Shop owner.</p></section>
+<section id="next"><h2>Read next</h2><p><a href="/english/guide/fake-order/">How to reduce fake cash-on-delivery orders</a></p></section>
+</main><footer class="sitefoot"><span>GTM Automation</span><nav><a href="/english/explore/">Explore</a><a href="/connect-en">Connect Facebook Page</a><a href="/guide/messenger-order/" lang="bn">বাংলা</a><a href="/privacy#english">Privacy (English summary)</a><a href="/terms#english">Terms (English summary)</a><a href="https://wa.me/8801886723675">WhatsApp</a><a href="https://www.instagram.com/gtmautomationbd/">Instagram</a></nav><p class="text-xs text-slate-500" data-business-identity="true">GTM Automation — Sole Proprietorship (Proprietor: NAJMIN AKTAR), IT Services · Badaghat Road, Sonatola-3100, Jalalabad, Sylhet Sadar, Sylhet, Bangladesh (No-8 Kandigaon Union) · WhatsApp Bot +880 1886 723675 · Human +880 1701 124361 · <a class="underline hover:text-neon-blue" href="mailto:contact@gtmautomation.net">contact@gtmautomation.net</a> · Trade License No. K.U.P/1085/26 (2026–27, valid till 30 June 2027)
+
+</p></footer><script>
+
+    (function () {
+
+      try {
+
+        var q = new URLSearchParams();
+
+        q.set('p', location.pathname);
+
+        q.set('r', document.referrer ? document.referrer.replace(/^https?:\/\//, '').split('/')[0] : 'direct');
+
+        q.set('w', String(Math.round(window.innerWidth / 100) * 100));
+
+        q.set('l', navigator.language || '');
+
+        var sid = sessionStorage.getItem('gtm_sid');
+
+        if (!sid) { sid = Math.random().toString(36).slice(2, 10); sessionStorage.setItem('gtm_sid', sid); }
+
+        q.set('s', sid);
+
+        q.set('t', Date.now().toString(36)); /* cache-buster: /px.gif must never be reused from cache */
+
+        new Image().src = '/px.gif?' + q.toString();
+
+      } catch (e) { /* counting must never break the page */ }
+
+    })();
+
+  </script><noscript><img alt="" aria-hidden="true" height="1" loading="lazy" src="/px.gif?p=/english/guide/messenger-order/&amp;js=0" width="1"/></noscript></body></html>
+
